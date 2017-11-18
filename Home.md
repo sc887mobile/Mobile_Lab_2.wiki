@@ -25,8 +25,6 @@ If you choose news search button, you will write the keyword what you want to se
 
 
 
-``````
-
 
 If you choose books search button, you will write the keyword about book. And app will send query to search books which have keyword in title by the google Books API. 
 
